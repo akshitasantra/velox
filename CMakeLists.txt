@@ -526,9 +526,11 @@ endif()
 
 # Set after the test of the CUDA compiler. Otherwise, the test fails with
 # -latomic not found because it is added right after the compiler exe.
+# On macOS, atomic support is built-in and doesn't require a separate library.
 if(
   "${CMAKE_CXX_COMPILER_ID}" STREQUAL "Clang"
   AND "${CMAKE_CXX_COMPILER_VERSION}" VERSION_GREATER_EQUAL 15
+  AND NOT APPLE
 )
   set(CMAKE_EXE_LINKER_FLAGS "-latomic")
 endif()

@@ -178,27 +178,27 @@ function install_faiss {
 }
 
 function install_velox_deps {
-  run_and_time install_velox_deps_from_brew
-  run_and_time install_ranges_v3
-  run_and_time install_double_conversion
-  run_and_time install_re2
-  run_and_time install_gflags
-  run_and_time install_glog
-  run_and_time install_boost
-  run_and_time install_protobuf
-  run_and_time install_fmt
-  run_and_time install_fast_float
-  run_and_time install_folly
-  run_and_time install_fizz
-  run_and_time install_wangle
-  run_and_time install_mvfst
-  run_and_time install_fbthrift
-  run_and_time install_xsimd
-  run_and_time install_stemmer
+  # run_and_time install_velox_deps_from_brew
+  # run_and_time install_ranges_v3
+  # run_and_time install_double_conversion
+  # run_and_time install_re2
+  # run_and_time install_gflags
+  # run_and_time install_glog
+  # run_and_time install_boost
+  # run_and_time install_protobuf
+  # run_and_time install_fmt
+  # run_and_time install_fast_float
+  # run_and_time install_folly
+  # run_and_time install_fizz
+  # run_and_time install_wangle
+  # run_and_time install_mvfst
+  # run_and_time install_fbthrift
+  # run_and_time install_xsimd
+  # run_and_time install_stemmer
   # We allow arrow to bundle thrift on MacOS due to issues with bison and flex.
   # See https://github.com/facebook/fbthrift/pull/317 for an explanation.
   # run_and_time install_thrift
-  run_and_time install_arrow
+  # run_and_time install_arrow
   run_and_time install_duckdb_clang
   run_and_time install_geos
   run_and_time install_s2geometry
